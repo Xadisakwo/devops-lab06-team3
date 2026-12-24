@@ -43,4 +43,4 @@ def add(a, b):
  return a + b  # พิมพ์เกินโดยไม่ตั้งใจ (ตามการ์ด)
 
 def square(a):
- return multiply(a, a)
+ return times(a, a)
