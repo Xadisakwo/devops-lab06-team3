@@ -19,3 +19,21 @@ def maximum(numbers):
     if len(numbers) == 0:
         raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
     return max(numbers)
+
+def percent(part, whole):
+    if whole == 0:
+        raise ValueError("whole ต้องไม่เป็น 0")
+    return part / whole * 100
+
+def average(numbers):
+ if len(numbers) == 0:
+  raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+ return sum(numbers) / len(numbers)
+
+def factorial(n):
+    if n < 0:
+        raise ValueError("n ต้องไม่ติดลบ")
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
