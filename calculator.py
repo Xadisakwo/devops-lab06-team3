@@ -15,6 +15,12 @@ def divide(a, b):
 def power(a, b): 
     return a ** b
 
+def percent(part, whole):
+    if whole == 0:
+        raise ValueError("whole ต้องไม่เป็น 0")
+    return part / whole * 100
+
+
 
 def average(numbers):
  if len(numbers) == 0:
@@ -28,4 +34,3 @@ def factorial(n):
     for i in range(2, n + 1):
         result *= i
     return result
-
