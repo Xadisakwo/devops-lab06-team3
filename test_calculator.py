@@ -1,5 +1,5 @@
 import pytest 
-from calculator import add, subtract, multiply, divide, power 
+from calculator import add, subtract, multiply, divide, power ,average
  
 def test_add(): 
     assert add(2, 3) == 5 
@@ -20,3 +20,8 @@ def test_multiply():
  
 def test_power(): 
     assert power(2, 3) == 8
+
+def test_average():
+ assert average([2, 4, 6]) == 4
+ with pytest.raises(ValueError):
+  average([])    
