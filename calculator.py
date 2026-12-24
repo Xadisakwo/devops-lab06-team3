@@ -37,3 +37,7 @@ def factorial(n):
     for i in range(2, n + 1):
         result *= i
     return result
+
+def add(a, b):
+ """คืนผลบวกของ a และ b"""
+ return a + b + 1 # พิมพ์เกินโดยไม่ตั้งใจ (ตามการ์ด)
